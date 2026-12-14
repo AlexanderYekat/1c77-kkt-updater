@@ -104,12 +104,12 @@
     "atol-service": {
       "id": "atol-service",
       "type": "windows-service",
-      "version": "2026.12.14-03",
+      "version": "2026.12.14-04",
       "repository": "AlexanderYekat/1c77-tspiot-atol",
-      "tag": "service-2026.12.14-03",
-      "asset": "atol-service-2026.12.14-03.zip",
-      "download_url": "https://github.com/AlexanderYekat/1c77-tspiot-atol/releases/download/service-2026.12.14-03/atol-service-2026.12.14-03.zip",
-      "sha256": "8cee0d0cd4835acb4b0d74608672e5fd4d66978df4955d586a23dc5502b56fdd"
+      "tag": "service-2026.12.14-04",
+      "asset": "atol-service-2026.12.14-04.zip",
+      "download_url": "https://github.com/AlexanderYekat/1c77-tspiot-atol/releases/download/service-2026.12.14-04/atol-service-2026.12.14-04.zip",
+      "sha256": "3c88fb3b0fca833b68b54b3c9720c886b2d8521e4d414f97d9f2604fcc398b61"
     },
     "shtrih-service": {
       "id": "shtrih-service",
